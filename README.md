@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (12 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (30 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -54,12 +54,13 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 04
 
-12 videos so far; same folder layout and channels by dialect as Pilot 01.
+30 videos so far; same folder layout and channels by dialect as Pilot 01.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
-| S22 Listening Check | [1 video](<Brag Reels/Wave 04/S22 Listening Check - Gulf/>) | [1 video](<Brag Reels/Wave 04/S22 Listening Check - Egyptian/>) | [1 video](<Brag Reels/Wave 04/S22 Listening Check - Moroccan/>) |
-| S24 Nothing to Download | [3 videos](<Brag Reels/Wave 04/S24 Nothing to Download - Gulf/>) | [3 videos](<Brag Reels/Wave 04/S24 Nothing to Download - Egyptian/>) | [3 videos](<Brag Reels/Wave 04/S24 Nothing to Download - Moroccan/>) |
+| S22 Listening Check | [3 videos](<Brag Reels/Wave 04/S22 Listening Check - Gulf/>) | [3 videos](<Brag Reels/Wave 04/S22 Listening Check - Egyptian/>) | [3 videos](<Brag Reels/Wave 04/S22 Listening Check - Moroccan/>) |
+| S24 Nothing to Download | [4 videos](<Brag Reels/Wave 04/S24 Nothing to Download - Gulf/>) | [4 videos](<Brag Reels/Wave 04/S24 Nothing to Download - Egyptian/>) | [4 videos](<Brag Reels/Wave 04/S24 Nothing to Download - Moroccan/>) |
+| S28 The Group Chat Asks | [3 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Gulf/>) | [3 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Egyptian/>) | [3 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Moroccan/>) |
 
 ## How to use
 
