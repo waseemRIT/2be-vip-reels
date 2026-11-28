@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (3 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -51,6 +51,14 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 | S18 Shy to Speak | [4 videos](<Brag Reels/Wave 03/S18 Shy to Speak - Gulf/>) | [4 videos](<Brag Reels/Wave 03/S18 Shy to Speak - Egyptian/>) | [4 videos](<Brag Reels/Wave 03/S18 Shy to Speak - Moroccan/>) |
 | S19 The CV Line | [4 videos](<Brag Reels/Wave 03/S19 The CV Line - Gulf/>) | [4 videos](<Brag Reels/Wave 03/S19 The CV Line - Egyptian/>) | [4 videos](<Brag Reels/Wave 03/S19 The CV Line - Moroccan/>) |
 | S20 Shift Work | [4 videos](<Brag Reels/Wave 03/S20 Shift Work - Gulf/>) | [4 videos](<Brag Reels/Wave 03/S20 Shift Work - Egyptian/>) | [4 videos](<Brag Reels/Wave 03/S20 Shift Work - Moroccan/>) |
+
+### Wave 04
+
+3 videos so far; same folder layout and channels by dialect as Pilot 01.
+
+| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+|---|---|---|---|
+| S24 Nothing to Download | [1 video](<Brag Reels/Wave 04/S24 Nothing to Download - Gulf/>) | [1 video](<Brag Reels/Wave 04/S24 Nothing to Download - Egyptian/>) | [1 video](<Brag Reels/Wave 04/S24 Nothing to Download - Moroccan/>) |
 
 ## How to use
 
