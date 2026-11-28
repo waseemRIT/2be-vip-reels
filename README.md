@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (93 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (99 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -54,7 +54,7 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 04
 
-93 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+99 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
@@ -64,8 +64,8 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 | S25 A Teacher Just for You | [3 videos](<Brag Reels/Wave 04/S25 A Teacher Just for You - Gulf/>) | [3 videos](<Brag Reels/Wave 04/S25 A Teacher Just for You - Egyptian/>) | [3 videos](<Brag Reels/Wave 04/S25 A Teacher Just for You - Moroccan/>) |
 | S26 Waiting in the Car | [4 videos](<Brag Reels/Wave 04/S26 Waiting in the Car - Gulf/>) | [4 videos](<Brag Reels/Wave 04/S26 Waiting in the Car - Egyptian/>) | [4 videos](<Brag Reels/Wave 04/S26 Waiting in the Car - Moroccan/>) |
 | S27 Your Pace | [2 videos](<Brag Reels/Wave 04/S27 Your Pace - Gulf/>) | [2 videos](<Brag Reels/Wave 04/S27 Your Pace - Egyptian/>) | [2 videos](<Brag Reels/Wave 04/S27 Your Pace - Moroccan/>) |
-| S28 The Group Chat Asks | [5 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Gulf/>) | [5 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Egyptian/>) | [5 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Moroccan/>) |
-| S29 The Barber's Bench | [1 video](<Brag Reels/Wave 04/S29 The Barber's Bench - Gulf/>) | [1 video](<Brag Reels/Wave 04/S29 The Barber's Bench - Egyptian/>) | [1 video](<Brag Reels/Wave 04/S29 The Barber's Bench - Moroccan/>) |
+| S28 The Group Chat Asks | [6 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Gulf/>) | [6 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Egyptian/>) | [6 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Moroccan/>) |
+| S29 The Barber's Bench | [2 videos](<Brag Reels/Wave 04/S29 The Barber's Bench - Gulf/>) | [2 videos](<Brag Reels/Wave 04/S29 The Barber's Bench - Egyptian/>) | [2 videos](<Brag Reels/Wave 04/S29 The Barber's Bench - Moroccan/>) |
 | S30 Weekend Morning | [3 videos](<Brag Reels/Wave 04/S30 Weekend Morning - Gulf/>) | [3 videos](<Brag Reels/Wave 04/S30 Weekend Morning - Egyptian/>) | [3 videos](<Brag Reels/Wave 04/S30 Weekend Morning - Moroccan/>) |
 
 ## How to use
