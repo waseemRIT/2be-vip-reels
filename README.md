@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (99 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (114 videos) + Wave 05 (3 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -54,19 +54,27 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 04
 
-99 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+114 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
 | S22 Listening Check | [4 videos](<Brag Reels/Wave 04/S22 Listening Check - Gulf/>) | [4 videos](<Brag Reels/Wave 04/S22 Listening Check - Egyptian/>) | [4 videos](<Brag Reels/Wave 04/S22 Listening Check - Moroccan/>) |
-| S23 You Are Here | [5 videos](<Brag Reels/Wave 04/S23 You Are Here - Gulf/>) | [5 videos](<Brag Reels/Wave 04/S23 You Are Here - Egyptian/>) | [5 videos](<Brag Reels/Wave 04/S23 You Are Here - Moroccan/>) |
+| S23 You Are Here | [6 videos](<Brag Reels/Wave 04/S23 You Are Here - Gulf/>) | [6 videos](<Brag Reels/Wave 04/S23 You Are Here - Egyptian/>) | [6 videos](<Brag Reels/Wave 04/S23 You Are Here - Moroccan/>) |
 | S24 Nothing to Download | [4 videos](<Brag Reels/Wave 04/S24 Nothing to Download - Gulf/>) | [4 videos](<Brag Reels/Wave 04/S24 Nothing to Download - Egyptian/>) | [4 videos](<Brag Reels/Wave 04/S24 Nothing to Download - Moroccan/>) |
-| S25 A Teacher Just for You | [3 videos](<Brag Reels/Wave 04/S25 A Teacher Just for You - Gulf/>) | [3 videos](<Brag Reels/Wave 04/S25 A Teacher Just for You - Egyptian/>) | [3 videos](<Brag Reels/Wave 04/S25 A Teacher Just for You - Moroccan/>) |
+| S25 A Teacher Just for You | [4 videos](<Brag Reels/Wave 04/S25 A Teacher Just for You - Gulf/>) | [4 videos](<Brag Reels/Wave 04/S25 A Teacher Just for You - Egyptian/>) | [4 videos](<Brag Reels/Wave 04/S25 A Teacher Just for You - Moroccan/>) |
 | S26 Waiting in the Car | [4 videos](<Brag Reels/Wave 04/S26 Waiting in the Car - Gulf/>) | [4 videos](<Brag Reels/Wave 04/S26 Waiting in the Car - Egyptian/>) | [4 videos](<Brag Reels/Wave 04/S26 Waiting in the Car - Moroccan/>) |
 | S27 Your Pace | [2 videos](<Brag Reels/Wave 04/S27 Your Pace - Gulf/>) | [2 videos](<Brag Reels/Wave 04/S27 Your Pace - Egyptian/>) | [2 videos](<Brag Reels/Wave 04/S27 Your Pace - Moroccan/>) |
-| S28 The Group Chat Asks | [6 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Gulf/>) | [6 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Egyptian/>) | [6 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Moroccan/>) |
+| S28 The Group Chat Asks | [7 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Gulf/>) | [7 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Egyptian/>) | [7 videos](<Brag Reels/Wave 04/S28 The Group Chat Asks - Moroccan/>) |
 | S29 The Barber's Bench | [2 videos](<Brag Reels/Wave 04/S29 The Barber's Bench - Gulf/>) | [2 videos](<Brag Reels/Wave 04/S29 The Barber's Bench - Egyptian/>) | [2 videos](<Brag Reels/Wave 04/S29 The Barber's Bench - Moroccan/>) |
-| S30 Weekend Morning | [3 videos](<Brag Reels/Wave 04/S30 Weekend Morning - Gulf/>) | [3 videos](<Brag Reels/Wave 04/S30 Weekend Morning - Egyptian/>) | [3 videos](<Brag Reels/Wave 04/S30 Weekend Morning - Moroccan/>) |
+| S30 Weekend Morning | [5 videos](<Brag Reels/Wave 04/S30 Weekend Morning - Gulf/>) | [5 videos](<Brag Reels/Wave 04/S30 Weekend Morning - Egyptian/>) | [5 videos](<Brag Reels/Wave 04/S30 Weekend Morning - Moroccan/>) |
+
+### Wave 05
+
+3 videos so far; same folder layout and channels by dialect as Pilot 01.
+
+| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+|---|---|---|---|
+| S31 The Phone Rings | [1 video](<Brag Reels/Wave 05/S31 The Phone Rings - Gulf/>) | [1 video](<Brag Reels/Wave 05/S31 The Phone Rings - Egyptian/>) | [1 video](<Brag Reels/Wave 05/S31 The Phone Rings - Moroccan/>) |
 
 ## How to use
 
