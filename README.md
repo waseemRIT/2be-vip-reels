@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (120 videos) + Wave 06 (18 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (120 videos) + Wave 06 (57 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -87,12 +87,17 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 06
 
-18 videos so far; same folder layout and channels by dialect as Pilot 01.
+57 videos so far; same folder layout and channels by dialect as Pilot 01.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
-| S41 The Voice Note You Delete | [1 video](<Brag Reels/Wave 06/S41 The Voice Note You Delete - Gulf/>) | [1 video](<Brag Reels/Wave 06/S41 The Voice Note You Delete - Egyptian/>) | [1 video](<Brag Reels/Wave 06/S41 The Voice Note You Delete - Moroccan/>) |
-| S49 Try Them On First (S11 remix) | [2 videos](<Brag Reels/Wave 06/S49 Try Them On First (S11 remix) - Gulf/>) | [2 videos](<Brag Reels/Wave 06/S49 Try Them On First (S11 remix) - Egyptian/>) | [2 videos](<Brag Reels/Wave 06/S49 Try Them On First (S11 remix) - Moroccan/>) |
+| S41 The Voice Note You Delete | [3 videos](<Brag Reels/Wave 06/S41 The Voice Note You Delete - Gulf/>) | [3 videos](<Brag Reels/Wave 06/S41 The Voice Note You Delete - Egyptian/>) | [3 videos](<Brag Reels/Wave 06/S41 The Voice Note You Delete - Moroccan/>) |
+| S42 For Here or To Go | [3 videos](<Brag Reels/Wave 06/S42 For Here or To Go - Gulf/>) | [3 videos](<Brag Reels/Wave 06/S42 For Here or To Go - Egyptian/>) | [3 videos](<Brag Reels/Wave 06/S42 For Here or To Go - Moroccan/>) |
+| S43 A Message From Future You | [2 videos](<Brag Reels/Wave 06/S43 A Message From Future You - Gulf/>) | [2 videos](<Brag Reels/Wave 06/S43 A Message From Future You - Egyptian/>) | [2 videos](<Brag Reels/Wave 06/S43 A Message From Future You - Moroccan/>) |
+| S45 Not Every Word | [1 video](<Brag Reels/Wave 06/S45 Not Every Word - Gulf/>) | [1 video](<Brag Reels/Wave 06/S45 Not Every Word - Egyptian/>) | [1 video](<Brag Reels/Wave 06/S45 Not Every Word - Moroccan/>) |
+| S46 Give Me a Second | [1 video](<Brag Reels/Wave 06/S46 Give Me a Second - Gulf/>) | [1 video](<Brag Reels/Wave 06/S46 Give Me a Second - Egyptian/>) | [1 video](<Brag Reels/Wave 06/S46 Give Me a Second - Moroccan/>) |
+| S48 Free Really (S01 remix) | [3 videos](<Brag Reels/Wave 06/S48 Free Really (S01 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 06/S48 Free Really (S01 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 06/S48 Free Really (S01 remix) - Moroccan/>) |
+| S49 Try Them On First (S11 remix) | [3 videos](<Brag Reels/Wave 06/S49 Try Them On First (S11 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 06/S49 Try Them On First (S11 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 06/S49 Try Them On First (S11 remix) - Moroccan/>) |
 | S50 Storage Full (S24 remix) | [3 videos](<Brag Reels/Wave 06/S50 Storage Full (S24 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 06/S50 Storage Full (S24 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 06/S50 Storage Full (S24 remix) - Moroccan/>) |
 
 ## How to use
