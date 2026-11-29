@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (117 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (120 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -70,11 +70,11 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 05
 
-117 videos so far; same folder layout and channels by dialect as Pilot 01.
+120 videos so far; same folder layout and channels by dialect as Pilot 01.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
-| S31 The Phone Rings | [3 videos](<Brag Reels/Wave 05/S31 The Phone Rings - Gulf/>) | [3 videos](<Brag Reels/Wave 05/S31 The Phone Rings - Egyptian/>) | [3 videos](<Brag Reels/Wave 05/S31 The Phone Rings - Moroccan/>) |
+| S31 The Phone Rings | [4 videos](<Brag Reels/Wave 05/S31 The Phone Rings - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S31 The Phone Rings - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S31 The Phone Rings - Moroccan/>) |
 | S32 Stuck at Dear | [4 videos](<Brag Reels/Wave 05/S32 Stuck at Dear - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S32 Stuck at Dear - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S32 Stuck at Dear - Moroccan/>) |
 | S33 The Site Speaks Arabic | [4 videos](<Brag Reels/Wave 05/S33 The Site Speaks Arabic - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S33 The Site Speaks Arabic - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S33 The Site Speaks Arabic - Moroccan/>) |
 | S34 Starting From Zero | [4 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Moroccan/>) |
