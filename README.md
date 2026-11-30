@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (141 videos) + Wave 07 (51 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (144 videos) + Wave 07 (51 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -87,13 +87,13 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 06
 
-141 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+144 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
 | S41 The Voice Note You Delete | [7 videos](<Brag Reels/Wave 06/S41 The Voice Note You Delete - Gulf/>) | [7 videos](<Brag Reels/Wave 06/S41 The Voice Note You Delete - Egyptian/>) | [7 videos](<Brag Reels/Wave 06/S41 The Voice Note You Delete - Moroccan/>) |
 | S42 For Here or To Go | [4 videos](<Brag Reels/Wave 06/S42 For Here or To Go - Gulf/>) | [4 videos](<Brag Reels/Wave 06/S42 For Here or To Go - Egyptian/>) | [4 videos](<Brag Reels/Wave 06/S42 For Here or To Go - Moroccan/>) |
-| S43 A Message From Future You | [6 videos](<Brag Reels/Wave 06/S43 A Message From Future You - Gulf/>) | [6 videos](<Brag Reels/Wave 06/S43 A Message From Future You - Egyptian/>) | [6 videos](<Brag Reels/Wave 06/S43 A Message From Future You - Moroccan/>) |
+| S43 A Message From Future You | [7 videos](<Brag Reels/Wave 06/S43 A Message From Future You - Gulf/>) | [7 videos](<Brag Reels/Wave 06/S43 A Message From Future You - Egyptian/>) | [7 videos](<Brag Reels/Wave 06/S43 A Message From Future You - Moroccan/>) |
 | S44 Your First Situation | [4 videos](<Brag Reels/Wave 06/S44 Your First Situation - Gulf/>) | [4 videos](<Brag Reels/Wave 06/S44 Your First Situation - Egyptian/>) | [4 videos](<Brag Reels/Wave 06/S44 Your First Situation - Moroccan/>) |
 | S45 Not Every Word | [4 videos](<Brag Reels/Wave 06/S45 Not Every Word - Gulf/>) | [4 videos](<Brag Reels/Wave 06/S45 Not Every Word - Egyptian/>) | [4 videos](<Brag Reels/Wave 06/S45 Not Every Word - Moroccan/>) |
 | S46 Give Me a Second | [6 videos](<Brag Reels/Wave 06/S46 Give Me a Second - Gulf/>) | [6 videos](<Brag Reels/Wave 06/S46 Give Me a Second - Egyptian/>) | [6 videos](<Brag Reels/Wave 06/S46 Give Me a Second - Moroccan/>) |
