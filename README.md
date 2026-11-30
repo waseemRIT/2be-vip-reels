@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (147 videos) + Wave 07 (51 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (147 videos) + Wave 07 (57 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -104,7 +104,7 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 07
 
-51 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+57 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
@@ -114,10 +114,10 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 | S54 Your Kid Asks (S15 remix) | [2 videos](<Brag Reels/Wave 07/S54 Your Kid Asks (S15 remix) - Gulf/>) | [2 videos](<Brag Reels/Wave 07/S54 Your Kid Asks (S15 remix) - Egyptian/>) | [2 videos](<Brag Reels/Wave 07/S54 Your Kid Asks (S15 remix) - Moroccan/>) |
 | S55 Three Quick Questions (S17 remix) | [1 video](<Brag Reels/Wave 07/S55 Three Quick Questions (S17 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S55 Three Quick Questions (S17 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S55 Three Quick Questions (S17 remix) - Moroccan/>) |
 | S56 Singing Along (S22 remix) | [1 video](<Brag Reels/Wave 07/S56 Singing Along (S22 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S56 Singing Along (S22 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S56 Singing Along (S22 remix) - Moroccan/>) |
-| S57 Autocorrect (S22 remix) | [1 video](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Moroccan/>) |
+| S57 Autocorrect (S22 remix) | [2 videos](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Gulf/>) | [2 videos](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Egyptian/>) | [2 videos](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Moroccan/>) |
 | S58 Free Restaurant Tips (S28 remix) | [1 video](<Brag Reels/Wave 07/S58 Free Restaurant Tips (S28 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S58 Free Restaurant Tips (S28 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S58 Free Restaurant Tips (S28 remix) - Moroccan/>) |
 | S59 The Client's Voice Note (S31 remix) | [1 video](<Brag Reels/Wave 07/S59 The Client's Voice Note (S31 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S59 The Client's Voice Note (S31 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S59 The Client's Voice Note (S31 remix) - Moroccan/>) |
-| S60 How Was Your Weekend (S31 remix) | [4 videos](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Gulf/>) | [4 videos](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Egyptian/>) | [4 videos](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Moroccan/>) |
+| S60 How Was Your Weekend (S31 remix) | [5 videos](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Gulf/>) | [5 videos](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Egyptian/>) | [5 videos](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Moroccan/>) |
 
 ## How to use
 
