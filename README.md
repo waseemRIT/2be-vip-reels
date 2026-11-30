@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (120 videos) + Wave 06 (120 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (120 videos) + Wave 06 (120 videos) + Wave 07 (6 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -101,6 +101,15 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 | S48 Free Really (S01 remix) | [4 videos](<Brag Reels/Wave 06/S48 Free Really (S01 remix) - Gulf/>) | [4 videos](<Brag Reels/Wave 06/S48 Free Really (S01 remix) - Egyptian/>) | [4 videos](<Brag Reels/Wave 06/S48 Free Really (S01 remix) - Moroccan/>) |
 | S49 Try Them On First (S11 remix) | [4 videos](<Brag Reels/Wave 06/S49 Try Them On First (S11 remix) - Gulf/>) | [4 videos](<Brag Reels/Wave 06/S49 Try Them On First (S11 remix) - Egyptian/>) | [4 videos](<Brag Reels/Wave 06/S49 Try Them On First (S11 remix) - Moroccan/>) |
 | S50 Storage Full (S24 remix) | [4 videos](<Brag Reels/Wave 06/S50 Storage Full (S24 remix) - Gulf/>) | [4 videos](<Brag Reels/Wave 06/S50 Storage Full (S24 remix) - Egyptian/>) | [4 videos](<Brag Reels/Wave 06/S50 Storage Full (S24 remix) - Moroccan/>) |
+
+### Wave 07
+
+6 videos so far; same folder layout and channels by dialect as Pilot 01.
+
+| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+|---|---|---|---|
+| S53 The Work Group Chat (S13 remix) | [1 video](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Moroccan/>) |
+| S60 How Was Your Weekend (S31 remix) | [1 video](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Moroccan/>) |
 
 ## How to use
 
