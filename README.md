@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (153 videos) + Wave 06 (135 videos) + Wave 07 (42 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (135 videos) + Wave 07 (42 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -70,7 +70,7 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 05
 
-153 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+156 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
@@ -79,7 +79,7 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 | S33 The Site Speaks Arabic | [4 videos](<Brag Reels/Wave 05/S33 The Site Speaks Arabic - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S33 The Site Speaks Arabic - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S33 The Site Speaks Arabic - Moroccan/>) |
 | S34 Starting From Zero | [8 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Gulf/>) | [8 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Egyptian/>) | [8 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Moroccan/>) |
 | S35 The Airport Question | [4 videos](<Brag Reels/Wave 05/S35 The Airport Question - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S35 The Airport Question - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S35 The Airport Question - Moroccan/>) |
-| S36 Big Day Tomorrow | [7 videos](<Brag Reels/Wave 05/S36 Big Day Tomorrow - Gulf/>) | [7 videos](<Brag Reels/Wave 05/S36 Big Day Tomorrow - Egyptian/>) | [7 videos](<Brag Reels/Wave 05/S36 Big Day Tomorrow - Moroccan/>) |
+| S36 Big Day Tomorrow | [8 videos](<Brag Reels/Wave 05/S36 Big Day Tomorrow - Gulf/>) | [8 videos](<Brag Reels/Wave 05/S36 Big Day Tomorrow - Egyptian/>) | [8 videos](<Brag Reels/Wave 05/S36 Big Day Tomorrow - Moroccan/>) |
 | S37 Even a Few Followers | [4 videos](<Brag Reels/Wave 05/S37 Even a Few Followers - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S37 Even a Few Followers - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S37 Even a Few Followers - Moroccan/>) |
 | S38 The Cafe Table | [4 videos](<Brag Reels/Wave 05/S38 The Cafe Table - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S38 The Cafe Table - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S38 The Cafe Table - Moroccan/>) |
 | S39 All in One Place | [4 videos](<Brag Reels/Wave 05/S39 All in One Place - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S39 All in One Place - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S39 All in One Place - Moroccan/>) |
