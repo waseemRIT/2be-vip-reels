@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (156 videos) + Wave 07 (138 videos) + Wave 08 (36 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (156 videos) + Wave 07 (138 videos) + Wave 08 (42 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -121,18 +121,18 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 08
 
-36 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+42 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
 | S61 Your Friend Paid (S01 remix) | [1 video](<Brag Reels/Wave 08/S61 Your Friend Paid (S01 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 08/S61 Your Friend Paid (S01 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 08/S61 Your Friend Paid (S01 remix) - Moroccan/>) |
-| S62 Judge for Yourself (S11 remix) | [1 video](<Brag Reels/Wave 08/S62 Judge for Yourself (S11 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 08/S62 Judge for Yourself (S11 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 08/S62 Judge for Yourself (S11 remix) - Moroccan/>) |
+| S62 Judge for Yourself (S11 remix) | [2 videos](<Brag Reels/Wave 08/S62 Judge for Yourself (S11 remix) - Gulf/>) | [2 videos](<Brag Reels/Wave 08/S62 Judge for Yourself (S11 remix) - Egyptian/>) | [2 videos](<Brag Reels/Wave 08/S62 Judge for Yourself (S11 remix) - Moroccan/>) |
 | S64 Your Accent (S18 remix) | [2 videos](<Brag Reels/Wave 08/S64 Your Accent (S18 remix) - Gulf/>) | [2 videos](<Brag Reels/Wave 08/S64 Your Accent (S18 remix) - Egyptian/>) | [2 videos](<Brag Reels/Wave 08/S64 Your Accent (S18 remix) - Moroccan/>) |
 | S65 Old Laptop (S24 remix) | [1 video](<Brag Reels/Wave 08/S65 Old Laptop (S24 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 08/S65 Old Laptop (S24 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 08/S65 Old Laptop (S24 remix) - Moroccan/>) |
 | S66 While Dinner Cooks (S26 remix) | [1 video](<Brag Reels/Wave 08/S66 While Dinner Cooks (S26 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 08/S66 While Dinner Cooks (S26 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 08/S66 While Dinner Cooks (S26 remix) - Moroccan/>) |
 | S67 Too Late at 45 (S34 remix) | [3 videos](<Brag Reels/Wave 08/S67 Too Late at 45 (S34 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 08/S67 Too Late at 45 (S34 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 08/S67 Too Late at 45 (S34 remix) - Moroccan/>) |
 | S68 Where To (S35 remix) | [1 video](<Brag Reels/Wave 08/S68 Where To (S35 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 08/S68 Where To (S35 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 08/S68 Where To (S35 remix) - Moroccan/>) |
-| S69 Shower English (S41 remix) | [1 video](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Moroccan/>) |
+| S69 Shower English (S41 remix) | [2 videos](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Gulf/>) | [2 videos](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Egyptian/>) | [2 videos](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Moroccan/>) |
 | S70 Phone Only on a Trip (S50 remix) | [1 video](<Brag Reels/Wave 08/S70 Phone Only on a Trip (S50 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 08/S70 Phone Only on a Trip (S50 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 08/S70 Phone Only on a Trip (S50 remix) - Moroccan/>) |
 
 ## How to use
