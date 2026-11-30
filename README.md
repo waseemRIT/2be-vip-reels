@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (120 videos) + Wave 06 (120 videos) + Wave 07 (6 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (120 videos) + Wave 06 (120 videos) + Wave 07 (9 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -104,11 +104,11 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 07
 
-6 videos so far; same folder layout and channels by dialect as Pilot 01.
+9 videos so far; same folder layout and channels by dialect as Pilot 01.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
-| S53 The Work Group Chat (S13 remix) | [1 video](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Moroccan/>) |
+| S53 The Work Group Chat (S13 remix) | [2 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Gulf/>) | [2 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Egyptian/>) | [2 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Moroccan/>) |
 | S60 How Was Your Weekend (S31 remix) | [1 video](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Moroccan/>) |
 
 ## How to use
