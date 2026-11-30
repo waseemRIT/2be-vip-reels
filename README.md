@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (156 videos) + Wave 07 (156 videos) + Wave 08 (117 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (156 videos) + Wave 07 (156 videos) + Wave 08 (126 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -121,7 +121,7 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 08
 
-117 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+126 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
@@ -131,9 +131,9 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 | S64 Your Accent (S18 remix) | [6 videos](<Brag Reels/Wave 08/S64 Your Accent (S18 remix) - Gulf/>) | [6 videos](<Brag Reels/Wave 08/S64 Your Accent (S18 remix) - Egyptian/>) | [6 videos](<Brag Reels/Wave 08/S64 Your Accent (S18 remix) - Moroccan/>) |
 | S65 Old Laptop (S24 remix) | [3 videos](<Brag Reels/Wave 08/S65 Old Laptop (S24 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 08/S65 Old Laptop (S24 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 08/S65 Old Laptop (S24 remix) - Moroccan/>) |
 | S66 While Dinner Cooks (S26 remix) | [3 videos](<Brag Reels/Wave 08/S66 While Dinner Cooks (S26 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 08/S66 While Dinner Cooks (S26 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 08/S66 While Dinner Cooks (S26 remix) - Moroccan/>) |
-| S67 Too Late at 45 (S34 remix) | [6 videos](<Brag Reels/Wave 08/S67 Too Late at 45 (S34 remix) - Gulf/>) | [6 videos](<Brag Reels/Wave 08/S67 Too Late at 45 (S34 remix) - Egyptian/>) | [6 videos](<Brag Reels/Wave 08/S67 Too Late at 45 (S34 remix) - Moroccan/>) |
-| S68 Where To (S35 remix) | [3 videos](<Brag Reels/Wave 08/S68 Where To (S35 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 08/S68 Where To (S35 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 08/S68 Where To (S35 remix) - Moroccan/>) |
-| S69 Shower English (S41 remix) | [3 videos](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Moroccan/>) |
+| S67 Too Late at 45 (S34 remix) | [7 videos](<Brag Reels/Wave 08/S67 Too Late at 45 (S34 remix) - Gulf/>) | [7 videos](<Brag Reels/Wave 08/S67 Too Late at 45 (S34 remix) - Egyptian/>) | [7 videos](<Brag Reels/Wave 08/S67 Too Late at 45 (S34 remix) - Moroccan/>) |
+| S68 Where To (S35 remix) | [4 videos](<Brag Reels/Wave 08/S68 Where To (S35 remix) - Gulf/>) | [4 videos](<Brag Reels/Wave 08/S68 Where To (S35 remix) - Egyptian/>) | [4 videos](<Brag Reels/Wave 08/S68 Where To (S35 remix) - Moroccan/>) |
+| S69 Shower English (S41 remix) | [4 videos](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Gulf/>) | [4 videos](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Egyptian/>) | [4 videos](<Brag Reels/Wave 08/S69 Shower English (S41 remix) - Moroccan/>) |
 | S70 Phone Only on a Trip (S50 remix) | [3 videos](<Brag Reels/Wave 08/S70 Phone Only on a Trip (S50 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 08/S70 Phone Only on a Trip (S50 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 08/S70 Phone Only on a Trip (S50 remix) - Moroccan/>) |
 
 ## How to use
