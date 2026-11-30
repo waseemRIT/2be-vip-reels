@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (129 videos) + Wave 06 (129 videos) + Wave 07 (21 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (135 videos) + Wave 06 (129 videos) + Wave 07 (27 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -70,14 +70,14 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 05
 
-129 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+135 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
 | S31 The Phone Rings | [4 videos](<Brag Reels/Wave 05/S31 The Phone Rings - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S31 The Phone Rings - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S31 The Phone Rings - Moroccan/>) |
 | S32 Stuck at Dear | [4 videos](<Brag Reels/Wave 05/S32 Stuck at Dear - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S32 Stuck at Dear - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S32 Stuck at Dear - Moroccan/>) |
 | S33 The Site Speaks Arabic | [4 videos](<Brag Reels/Wave 05/S33 The Site Speaks Arabic - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S33 The Site Speaks Arabic - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S33 The Site Speaks Arabic - Moroccan/>) |
-| S34 Starting From Zero | [5 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Gulf/>) | [5 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Egyptian/>) | [5 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Moroccan/>) |
+| S34 Starting From Zero | [7 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Gulf/>) | [7 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Egyptian/>) | [7 videos](<Brag Reels/Wave 05/S34 Starting From Zero - Moroccan/>) |
 | S35 The Airport Question | [4 videos](<Brag Reels/Wave 05/S35 The Airport Question - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S35 The Airport Question - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S35 The Airport Question - Moroccan/>) |
 | S36 Big Day Tomorrow | [5 videos](<Brag Reels/Wave 05/S36 Big Day Tomorrow - Gulf/>) | [5 videos](<Brag Reels/Wave 05/S36 Big Day Tomorrow - Egyptian/>) | [5 videos](<Brag Reels/Wave 05/S36 Big Day Tomorrow - Moroccan/>) |
 | S37 Even a Few Followers | [4 videos](<Brag Reels/Wave 05/S37 Even a Few Followers - Gulf/>) | [4 videos](<Brag Reels/Wave 05/S37 Even a Few Followers - Egyptian/>) | [4 videos](<Brag Reels/Wave 05/S37 Even a Few Followers - Moroccan/>) |
@@ -104,11 +104,12 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 07
 
-21 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+27 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
-| S53 The Work Group Chat (S13 remix) | [3 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Gulf/>) | [3 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Egyptian/>) | [3 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Moroccan/>) |
+| S53 The Work Group Chat (S13 remix) | [4 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Gulf/>) | [4 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Egyptian/>) | [4 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Moroccan/>) |
+| S57 Autocorrect (S22 remix) | [1 video](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Moroccan/>) |
 | S60 How Was Your Weekend (S31 remix) | [4 videos](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Gulf/>) | [4 videos](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Egyptian/>) | [4 videos](<Brag Reels/Wave 07/S60 How Was Your Weekend (S31 remix) - Moroccan/>) |
 
 ## How to use
