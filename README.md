@@ -4,7 +4,7 @@ Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (147 videos) + Wave 06 (129 videos) + Wave 07 (30 videos) |
+| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (147 videos) + Wave 06 (129 videos) + Wave 07 (33 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
 
@@ -104,10 +104,11 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 07
 
-30 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+33 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
 | Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
 |---|---|---|---|
+| S51 Stuck on a Sentence (S05 remix) | [1 video](<Brag Reels/Wave 07/S51 Stuck on a Sentence (S05 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S51 Stuck on a Sentence (S05 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S51 Stuck on a Sentence (S05 remix) - Moroccan/>) |
 | S53 The Work Group Chat (S13 remix) | [4 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Gulf/>) | [4 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Egyptian/>) | [4 videos](<Brag Reels/Wave 07/S53 The Work Group Chat (S13 remix) - Moroccan/>) |
 | S57 Autocorrect (S22 remix) | [1 video](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S57 Autocorrect (S22 remix) - Moroccan/>) |
 | S59 The Client's Voice Note (S31 remix) | [1 video](<Brag Reels/Wave 07/S59 The Client's Voice Note (S31 remix) - Gulf/>) | [1 video](<Brag Reels/Wave 07/S59 The Client's Voice Note (S31 remix) - Egyptian/>) | [1 video](<Brag Reels/Wave 07/S59 The Client's Voice Note (S31 remix) - Moroccan/>) |
