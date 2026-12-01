@@ -1,16 +1,17 @@
 # 2Be.vip — Reels & Slideshows
 
-Ready-to-post handwriting reels, swipeable slideshows (slide images + video) and 2Be brag reels.
+Ready-to-post handwriting reels, swipeable slideshows (slide images + video), 2Be brag reels and UGC-style reels.
 
 | Series | Posts |
 |---|---|
-| [Brag Reels](<Brag Reels/>) | 7 films + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (156 videos) + Wave 07 (156 videos) + Wave 08 (156 videos) |
+| [Brag Reels](<Brag Reels/>) | 11 films × 3 dialects (33 videos) + Pilot 01 (36 videos) + Wave 02 (72 videos) + Wave 03 (120 videos + 36 narrated) + Wave 04 (144 videos) + Wave 05 (156 videos) + Wave 06 (156 videos) + Wave 07 (156 videos) + Wave 08 (156 videos) |
 | [Handwriting Reels](<Handwriting Reels/>) | 250 |
 | [Slideshows](<Slideshows/>) | 100 |
+| [UGC](<UGC/>) | 1 |
 
 ## Brag Reels
 
-`EP01`–`EP07` are single films. **Pilot 01** is 36 short Arabic promos for 2Be.vip: 3 scripts × 3 dialects × 4 styles (keynote, device, scene, illustrated). Each folder holds one script in one dialect: the 4 videos, a `cover - <style>.jpg` and a `caption - <style>.txt` for each.
+`EP01`–`EP11` are single films, each in three dialects: Gulf (`EPnn <Title>.mp4` + `caption.txt`), Egyptian (`EPnn <Title> - Egyptian.mp4` + `caption - Egyptian.txt`) and Moroccan (`EPnn <Title> - Moroccan.mp4` + `caption - Moroccan.txt`). **Pilot 01** is 36 short Arabic promos for 2Be.vip: 3 scripts × 3 dialects × 4 styles (keynote, device, scene, illustrated). Each folder holds one script in one dialect: the 4 videos, a `cover - <style>.jpg` and a `caption - <style>.txt` for each.
 
 Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada · **Moroccan** → Idrees.
 
