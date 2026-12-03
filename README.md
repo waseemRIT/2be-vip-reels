@@ -11,7 +11,7 @@ Promo reels for 2Be.vip, handwriting vocabulary reels, slideshows and UGC.
 | <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/handwriting.gif" width="120"> | **[Handwriting Reels](<Handwriting Reels/>)**<br>A pen writes English words and their Arabic meaning on paper — one themed word list per reel. | 250 |
 | <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/slideshows.jpg" width="120"> | **[Slideshows](<Slideshows/>)**<br>Swipeable carousel posts with everyday English tips, phrases and vocabulary (slide images + video). | 100 |
 | <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/ugc.jpg" width="120"> | **[UGC Reels](<UGC/>)**<br>Talking-head, creator-style reels about learning English with 2Be.vip. | 1 |
-| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/cinematic-absurd.jpg" width="120"> | **[Cinematic Absurd](<Cinematic Absurd/>)**<br>Photoreal deadpan comedy shorts on golden 35mm film: absurd worlds like a city run by chimps, a company run by cats, knights on a Monday. | 5 |
+| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/cinematic-absurd.jpg" width="120"> | **[Cinematic Absurd](<Cinematic Absurd/>)**<br>Photoreal deadpan comedy shorts on golden 35mm film: absurd worlds like a city run by chimps, a company run by cats, knights on a Monday. | 6 |
 
 Every post folder holds the video (`.mp4`) and a ready-to-paste `caption.txt` (some also have a `cover.jpg`). Click a file, then **Download**.
 
@@ -32,7 +32,7 @@ Made for **[2Be.vip](https://www.2be.vip)**
 | <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/handwriting.gif" width="120"> | **[ريلز الكتابة بخط اليد](<Handwriting Reels/>)**<br>قلم يكتب كلمات إنجليزية ومعناها بالعربي على الورق — قائمة كلمات بموضوع واحد في كل ريل. | 250 |
 | <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/slideshows.jpg" width="120"> | **[شرائح العرض](<Slideshows/>)**<br>منشورات شرائح تُسحب بالإصبع، فيها نصائح وعبارات ومفردات إنجليزية يومية (صور الشرائح + فيديو). | 100 |
 | <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/ugc.jpg" width="120"> | **[ريلز بأسلوب صنّاع المحتوى](<UGC/>)**<br>ريلز بأسلوب صنّاع المحتوى عن تعلّم الإنجليزي مع 2Be.vip. | 1 |
-| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/cinematic-absurd.jpg" width="120"> | **[ريلز سينمائية عبثية](<Cinematic Absurd/>)**<br>ريلز كوميدية واقعية بأسلوب سينمائي دافئ وجدّي في عبثيته: عوالم غريبة مثل مدينة يديرها الشمبانزي، وشركة تديرها القطط، وفرسان في يوم اثنين. | 5 |
+| <img src="https://raw.githubusercontent.com/waseemRIT/2be-vip-content/main/samples/cinematic-absurd.jpg" width="120"> | **[ريلز سينمائية عبثية](<Cinematic Absurd/>)**<br>ريلز كوميدية واقعية بأسلوب سينمائي دافئ وجدّي في عبثيته: عوالم غريبة مثل مدينة يديرها الشمبانزي، وشركة تديرها القطط، وفرسان في يوم اثنين. | 6 |
 
 كل مجلد منشور فيه الفيديو (`.mp4`) وكابشن جاهز للنسخ `caption.txt`. اضغط على الملف ثم **Download**.
 
