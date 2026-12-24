@@ -1,10 +1,10 @@
 # Cinematic Absurd
 
-Photoreal deadpan comedy shorts on golden 35mm film: absurd worlds like a city run by chimps, a company run by cats, knights on a Monday.
+Photoreal deadpan comedy shorts on golden 35mm film: absurd worlds like a company run by cats or knights on a Monday.
 
 <div dir="rtl">
 
-**ريلز سينمائية عبثية** — ريلز كوميدية واقعية بأسلوب سينمائي دافئ وجدّي في عبثيته: عوالم غريبة مثل مدينة يديرها الشمبانزي، وشركة تديرها القطط، وفرسان في يوم اثنين.
+**ريلز سينمائية عبثية** — ريلز كوميدية واقعية بأسلوب سينمائي دافئ وجدّي في عبثيته: عوالم غريبة مثل شركة تديرها القطط وفرسان في يوم اثنين.
 
 </div>
 

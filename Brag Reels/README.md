@@ -10,13 +10,13 @@ Arabic promo reels for 2Be.vip in 4 styles and 3 dialects (Gulf, Egyptian, Moroc
 
 ← [All Reels & Slideshows](../) · [2Be content menu](https://github.com/waseemRIT/2be-vip-content)
 
+Older series, kept for reference. Not in use right now.
+
 ## How it is organised
 
 `EP01`–`EP11` are single films, each in three dialects: Gulf (`EPnn <Title>.mp4` + `caption.txt`), Egyptian (`EPnn <Title> - Egyptian.mp4` + `caption - Egyptian.txt`) and Moroccan (`EPnn <Title> - Moroccan.mp4` + `caption - Moroccan.txt`). **Pilot 01** is 36 short Arabic promos for 2Be.vip: 3 scripts × 3 dialects × 4 styles (keynote, device, scene, illustrated). Each folder holds one script in one dialect: the 4 videos, a `cover - <style>.jpg` and a `caption - <style>.txt` for each.
 
-Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada · **Moroccan** → Idrees.
-
-| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+| Script | Gulf | Egyptian | Moroccan |
 |---|---|---|---|
 | S01 Why Pay to Know Your Level | [4 videos](<Pilot 01/S01 Why Pay to Know Your Level - Gulf/>) | [4 videos](<Pilot 01/S01 Why Pay to Know Your Level - Egyptian/>) | [4 videos](<Pilot 01/S01 Why Pay to Know Your Level - Moroccan/>) |
 | S05 Like Booking a Ride | [4 videos](<Pilot 01/S05 Like Booking a Ride - Gulf/>) | [4 videos](<Pilot 01/S05 Like Booking a Ride - Egyptian/>) | [4 videos](<Pilot 01/S05 Like Booking a Ride - Moroccan/>) |
@@ -24,9 +24,9 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 02
 
-72 promos: 6 scripts × 3 dialects × 4 styles, same folder layout and the same channels by dialect as Pilot 01.
+72 promos: 6 scripts × 3 dialects × 4 styles, same folder layout as Pilot 01.
 
-| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+| Script | Gulf | Egyptian | Moroccan |
 |---|---|---|---|
 | S02 Intermediate Says Who | [4 videos](<Wave 02/S02 Intermediate Says Who - Gulf/>) | [4 videos](<Wave 02/S02 Intermediate Says Who - Egyptian/>) | [4 videos](<Wave 02/S02 Intermediate Says Who - Moroccan/>) |
 | S03 You're Not Zero | [4 videos](<Wave 02/S03 You're Not Zero - Gulf/>) | [4 videos](<Wave 02/S03 You're Not Zero - Egyptian/>) | [4 videos](<Wave 02/S03 You're Not Zero - Moroccan/>) |
@@ -39,9 +39,9 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 **Narrated versions:** S15 Kids Asleep, S17 One Link, Three Steps, S18 Shy to Speak also have a voice-over in all four styles and all three dialects (36 videos): `<style> - voiced.mp4`, with `caption - <style> - voiced.txt`. All other Wave 03 videos are music-only.
 
-120 music-only promos: 10 scripts × 3 dialects × 4 styles, same folder layout and the same channels by dialect as Pilot 01.
+120 music-only promos: 10 scripts × 3 dialects × 4 styles, same folder layout as Pilot 01.
 
-| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+| Script | Gulf | Egyptian | Moroccan |
 |---|---|---|---|
 | S11 Try Before You Decide | [4 videos](<Wave 03/S11 Try Before You Decide - Gulf/>) | [4 videos](<Wave 03/S11 Try Before You Decide - Egyptian/>) | [4 videos](<Wave 03/S11 Try Before You Decide - Moroccan/>) |
 | S12 The Book Needs a Teacher | [4 videos](<Wave 03/S12 The Book Needs a Teacher - Gulf/>) | [4 videos](<Wave 03/S12 The Book Needs a Teacher - Egyptian/>) | [4 videos](<Wave 03/S12 The Book Needs a Teacher - Moroccan/>) |
@@ -56,9 +56,9 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 04
 
-144 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+144 videos so far; same folder layout as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
-| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+| Script | Gulf | Egyptian | Moroccan |
 |---|---|---|---|
 | S22 Listening Check | [4 videos](<Wave 04/S22 Listening Check - Gulf/>) | [4 videos](<Wave 04/S22 Listening Check - Egyptian/>) | [4 videos](<Wave 04/S22 Listening Check - Moroccan/>) |
 | S23 You Are Here | [8 videos](<Wave 04/S23 You Are Here - Gulf/>) | [8 videos](<Wave 04/S23 You Are Here - Egyptian/>) | [8 videos](<Wave 04/S23 You Are Here - Moroccan/>) |
@@ -72,9 +72,9 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 05
 
-156 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+156 videos so far; same folder layout as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
-| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+| Script | Gulf | Egyptian | Moroccan |
 |---|---|---|---|
 | S31 The Phone Rings | [4 videos](<Wave 05/S31 The Phone Rings - Gulf/>) | [4 videos](<Wave 05/S31 The Phone Rings - Egyptian/>) | [4 videos](<Wave 05/S31 The Phone Rings - Moroccan/>) |
 | S32 Stuck at Dear | [4 videos](<Wave 05/S32 Stuck at Dear - Gulf/>) | [4 videos](<Wave 05/S32 Stuck at Dear - Egyptian/>) | [4 videos](<Wave 05/S32 Stuck at Dear - Moroccan/>) |
@@ -89,9 +89,9 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 06
 
-156 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+156 videos so far; same folder layout as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
-| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+| Script | Gulf | Egyptian | Moroccan |
 |---|---|---|---|
 | S41 The Voice Note You Delete | [8 videos](<Wave 06/S41 The Voice Note You Delete - Gulf/>) | [8 videos](<Wave 06/S41 The Voice Note You Delete - Egyptian/>) | [8 videos](<Wave 06/S41 The Voice Note You Delete - Moroccan/>) |
 | S42 For Here or To Go | [4 videos](<Wave 06/S42 For Here or To Go - Gulf/>) | [4 videos](<Wave 06/S42 For Here or To Go - Egyptian/>) | [4 videos](<Wave 06/S42 For Here or To Go - Moroccan/>) |
@@ -106,9 +106,9 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 07
 
-156 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+156 videos so far; same folder layout as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
-| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+| Script | Gulf | Egyptian | Moroccan |
 |---|---|---|---|
 | S51 Stuck on a Sentence (S05 remix) | [4 videos](<Wave 07/S51 Stuck on a Sentence (S05 remix) - Gulf/>) | [4 videos](<Wave 07/S51 Stuck on a Sentence (S05 remix) - Egyptian/>) | [4 videos](<Wave 07/S51 Stuck on a Sentence (S05 remix) - Moroccan/>) |
 | S52 No Capital Needed (S09 remix) | [4 videos](<Wave 07/S52 No Capital Needed (S09 remix) - Gulf/>) | [4 videos](<Wave 07/S52 No Capital Needed (S09 remix) - Egyptian/>) | [4 videos](<Wave 07/S52 No Capital Needed (S09 remix) - Moroccan/>) |
@@ -123,9 +123,9 @@ Channels by dialect: **Gulf** → Sami and Sawalif · **Egyptian** → Hamada ·
 
 ### Wave 08
 
-156 videos so far; same folder layout and channels by dialect as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
+156 videos so far; same folder layout as Pilot 01. Narrated versions are named `<style> - voiced.mp4`.
 
-| Script | Gulf (Sami, Sawalif) | Egyptian (Hamada) | Moroccan (Idrees) |
+| Script | Gulf | Egyptian | Moroccan |
 |---|---|---|---|
 | S61 Your Friend Paid (S01 remix) | [4 videos](<Wave 08/S61 Your Friend Paid (S01 remix) - Gulf/>) | [4 videos](<Wave 08/S61 Your Friend Paid (S01 remix) - Egyptian/>) | [4 videos](<Wave 08/S61 Your Friend Paid (S01 remix) - Moroccan/>) |
 | S62 Judge for Yourself (S11 remix) | [8 videos](<Wave 08/S62 Judge for Yourself (S11 remix) - Gulf/>) | [8 videos](<Wave 08/S62 Judge for Yourself (S11 remix) - Egyptian/>) | [8 videos](<Wave 08/S62 Judge for Yourself (S11 remix) - Moroccan/>) |
